@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">PennyTrack</string>
+    <string name="tab_home">Home</string>
+    <string name="tab_income">Income</string>
+    <string name="tab_expenses">Expenses</string>
+    <string name="tab_budgets">Budgets</string>
+    <string name="tab_reports">Reports</string>
+    <string name="err_amount">Enter a positive amount</string>
+    <string name="err_empty">This field cannot be empty</string>
+</resources>
